@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Student Management System</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="auth-page">
+        <div class="auth-container">
+            <div class="auth-card">
+                <div class="auth-header" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
+                    <i class="fas fa-user-shield"></i>
+                    <h2>Host/Admin Login</h2>
+                    <p>Access the control panel</p>
+                </div>
+                <div class="auth-body">
+                    <form id="hostLoginForm">
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter admin email" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Password</label>
+                            <input type="password" id="password" class="form-control" placeholder="Enter password" required>
+                        </div>
+                        <button type="submit" class="btn btn-dark btn-block">
+                            <i class="fas fa-sign-in-alt"></i> Login as Host
+                        </button>
+                    </form>
+                </div>
+                <div class="auth-footer">
+                    <p><a href="index.html"><i class="fas fa-home"></i> Back to Home</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
